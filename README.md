@@ -38,7 +38,7 @@ Se implementaron escenarios positivos y negativos, validando:
 - Esquema JSON
 - Reglas de negocio
 
-También se utilizó un helper JavaScript para generar datos dinámicos y evitar colisiones de email.
+También se utilizó un helper JavaScript para generar datos dinámicos.
 
 ## Ejecución
 Se implementaron distintos runners para:
